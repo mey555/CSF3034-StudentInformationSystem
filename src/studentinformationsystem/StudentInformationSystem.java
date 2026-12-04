@@ -15,7 +15,7 @@ public class StudentInformationSystem {
     public static void main(String[] args) {
         //student information
         String studentName = "Mey Lian";
-        String studentID = "S88902";
+        String studentID = "S88992";
         
         //store two marks
         double mark1 = 85;
